@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "Regular Cheesecake",
+        "price": 150,
+        "stock": 20
+    },
+    {
+        "id": 2,
+        "name": "Blueberry Cheesecake",
+        "price": 180,
+        "stock": 15
+    },
+    {
+        "id": 3,
+        "name": "Strawberry Cheesecake",
+        "price": 180,
+        "stock": 15
+    },
+    {
+        "id": 4,
+        "name": "New York Style Cheesecake",
+        "price": 200,
+        "stock": 10
+    }
+]
